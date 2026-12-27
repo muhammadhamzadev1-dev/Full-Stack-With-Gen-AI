@@ -19,4 +19,12 @@ authRouter.post("/register", authController.registerUserController);
  */
 authRouter.post("/login", authController.loginUserController);
 
+/**
+ * @Route /api/auth/logout
+ * @Method POST
+ * @Description logout a user
+ * @Access Public
+ */
+authRouter.get("/logout", authController.logoutUserController);
+
 export default authRouter;
